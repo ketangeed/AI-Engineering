@@ -1,48 +1,37 @@
 def add (a, b):
-    return a+b
+    return a + b
 
 def sub (a, b):
-    return a-b
+    return a - b
 
 def mul (a, b):
-    return a*b
+    return a * b
 
 def div (a, b):
-    return a/b
+    return a / b
 
+while True :
+    ask_op = input("Enter the Operation (+, -, *, /) or Quit : ")
 
-while True:
-    op = input("Enter the operation (+, -, *, /) or Quit = ")
-
-    if op.upper() == "QUIT":
+    if ask_op.upper() == "QUIT":
         break
 
-    n1 = int(input("Enter the First Number : "))
-    n2 = int(input("Enter the Second Number : "))
+    num_1 = int(input("Enter the first Number : "))
+    num_2 = int(input("Enter the Second Number : "))
 
+
+    if ask_op == "+":
+        print(add(num_1, num_2))
+
+    elif ask_op == "-":
+        print(sub(num_1, num_2))
+
+    elif ask_op == "*":
+        print(mul(num_1, num_2))
+
+    elif ask_op == "/":
+        if num_2 == 0:
+            print("Cannot divided by zero..")
+        else:
+            print(div(num_1, num_2))
     
-    if op == "+":
-        print(add(n1, n2))
-    elif op == "-":
-        print(sub(n1, n2))
-    elif op == "*":
-        print(mul(n1, n2))
-    elif op ==  "/":
-        print(div(n1, n2))
-
-
-    
-import random
-
-num = random.randint(1, 10)
-
-while True:
-    ask = int(input("Guess the number between(1 to 10) : "))
-
-    if ask > num :
-        print("Too High")
-    elif ask < num :
-        print("Too Low")
-    else:
-        print(f"{ask} is Correct Guess....")
-        break
