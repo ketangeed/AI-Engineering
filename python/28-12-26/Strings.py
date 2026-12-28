@@ -57,116 +57,231 @@
 
 
 
-word = "pymaster india"
-u_word = word.upper()
-print(u_word)
-t_word = word.title()
-print(t_word)
+# word = "pymaster india"
+# u_word = word.upper()
+# print(u_word)
+# t_word = word.title()
+# print(t_word)
 
-word1 = " clean this "
-print(len(word1))
+# word1 = " clean this "
+# print(len(word1))
 
-c_word1 = word1.strip()
-print(c_word1, len(c_word1))
+# c_word1 = word1.strip()
+# print(c_word1, len(c_word1))
 
-a = "12345"
-print(a.isdigit())
-b = "hello123"
-print(b.isalpha())
-
-
-sen = "This is bad code with bad habits"
-print(sen.replace("bad", "good"))
-
-sen2 = "one:two:three"
-print(sen2.split(":"))
-
-sen3 = ['Python', 'is', 'fun']
-print(" ".join(sen3))
-
-sen4 = "Python"
-
-print(sen4.startswith("Py") and sen4.endswith("on"))
+# a = "12345"
+# print(a.isdigit())
+# b = "hello123"
+# print(b.isalpha())
 
 
+# sen = "This is bad code with bad habits"
+# print(sen.replace("bad", "good"))
 
-print("7".zfill(4))
+# sen2 = "one:two:three"
+# print(sen2.split(":"))
 
-x = "Ketan"
-y = 99
+# sen3 = ['Python', 'is', 'fun']
+# print(" ".join(sen3))
 
-print(f"My name is {x} and my score is {y:2f}")
+# sen4 = "Python"
+
+# print(sen4.startswith("Py") and sen4.endswith("on"))
 
 
 
-sen5 = "Pymaster India"
-print(sen5.find("India"), sen5.index("India"))
+# print("7".zfill(4))
 
-w = "banana"
-print(w.count("an"))
-print(w.count("a"))
+# x = "Ketan"
+# y = 99
 
-sen6 = "Rajeev,25,Varanasi,Python"
-sen7 = sen6.split(",")
-print(sen7)
-
-for ch in sen7:
-    print(ch)
-
-s = "***hello world***"
-print(s.strip("*"))
+# print(f"My name is {x} and my score is {y:2f}")
 
 
-user = input("Enter a digit : ")
-if user.isdigit():
-    print(True)
-else:
-    print(False)
 
-word = "Pymaster India"
-print(word.swapcase())
+# sen5 = "Pymaster India"
+# print(sen5.find("India"), sen5.index("India"))
+
+# w = "banana"
+# print(w.count("an"))
+# print(w.count("a"))
+
+# sen6 = "Rajeev,25,Varanasi,Python"
+# sen7 = sen6.split(",")
+# print(sen7)
+
+# for ch in sen7:
+#     print(ch)
+
+# s = "***hello world***"
+# print(s.strip("*"))
 
 
-def ss(a, b):
-    result = a.find(b)
-    if result >= 0:
-        return True
-    else:
-        return False
+# user = input("Enter a digit : ")
+# if user.isdigit():
+#     print(True)
+# else:
+#     print(False)
+
+# word = "Pymaster India"
+# print(word.swapcase())
+
+
+# def ss(a, b):
+#     result = a.find(b)
+#     if result >= 0:
+#         return True
+#     else:
+#         return False
      
 
-a = ss("concat", "cat")
-print(a)
+# a = ss("concat", "cat")
+# print(a)
 
 
-s = "a::b::c"
-r = s.split("::")
-print("|".join(r))
+# s = "a::b::c"
+# r = s.split("::")
+# print("|".join(r))
 
 
-def counts(string):
-    count = 0
-    vowels = ["a", "e", "i", "o", "u"]
-    for ch in  string:
-        if ch.lower() in vowels:
-            count += 1
-        else:
-            pass
+# def counts(string):
+#     count = 0
+#     vowels = ["a", "e", "i", "o", "u"]
+#     for ch in  string:
+#         if ch.lower() in vowels:
+#             count += 1
+#         else:
+#             pass
 
-    return count
+#     return count
 
-s = counts("aaa")
-print(s)
-
-
-sen8 = input("Enter a word : ")
-
-print(sen8.istitle())
+# s = counts("aaa")
+# print(s)
 
 
+# sen8 = input("Enter a word : ")
 
-def sen(string):
-    return string.split()
+# print(sen8.istitle())
 
-sss = sen(" i am ketan ")
-print(sss)
+
+
+# def sen(string):
+#     return string.split()
+
+# sss = sen(" i am ketan ")
+# print(sss)
+
+
+
+
+# IF /ELIF/ ELSE
+
+# marks = int(input("Enter the marks : "))
+
+# if marks >= 90 :
+#     print("Grade A")
+# elif marks >= 80:
+#     print("Grade B")
+# elif marks >= 70:
+#     print("Grade C")
+# elif marks >= 60:
+#     print("Grade D")
+# else:
+#     print("Fail")
+
+
+
+# # Match Case 
+# while True :
+#     op = input("Enter the Operation (+, -, *, /) or Quit : ")
+#     if op.upper() == "QUIT":
+#             break
+#     a = int(input("Enter the First number : "))
+#     b = int(input("Enter the second number : "))
+
+#     match op:
+#         case "+":
+#             print(a + b)
+#         case "-":
+#             print(a - b)
+#         case "*":
+#             print(a * b)
+#         case "/":
+#             print(a / b)
+#         case _:
+#             pass
+
+    
+
+
+# ask  = int(input("Enter the number : "))
+
+# if ask > 0:
+#     print("Positive")
+# elif ask == 0:
+#     print("Zero")
+# else:
+#     print("Negative")
+
+
+# widrawal_amt = int(input("Enter the widrawal amount : "))
+# balance : 20000
+
+# if widrawal_amt <= balance:
+#     print("Success")
+# else:
+#     print("inSufficient funds...")
+
+
+
+
+# Looopsss
+# num = int(input("Enter the number : "))
+
+# for i in range(1, 11):
+#     print(f"{num} * {i} = {num *i}")
+
+
+# count = 5
+
+# while count > 0:
+#     print(count)
+#     if count == 1:
+#         print("Rocket Launch")
+#     count -= 1
+
+
+# result = 0
+# for i in range(1, 101):
+#     result += i
+# print(result)
+
+
+# for i in range(1,21):
+#     if i % 2 == 0:
+#         print(f"Even = {i}")
+#     else:
+#         continue
+
+
+
+n = int(input("Enter the Number between (1 to 100): "))
+
+while n > 0:
+    if n == 1:
+        print("Not a Prime Number...")
+        break
+ 
+    else:
+        if n == 2 or n == 3:
+            print("Prime Number")
+            break
+        count = 0
+        for i in range (1, 101):
+            if n % i == 0:
+                count += 1
+            if count > 2:
+                print("Not a Prime Number")
+            else:
+                print("Prime Number")
+                break
