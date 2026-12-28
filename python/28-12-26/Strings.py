@@ -96,3 +96,77 @@ x = "Ketan"
 y = 99
 
 print(f"My name is {x} and my score is {y:2f}")
+
+
+
+sen5 = "Pymaster India"
+print(sen5.find("India"), sen5.index("India"))
+
+w = "banana"
+print(w.count("an"))
+print(w.count("a"))
+
+sen6 = "Rajeev,25,Varanasi,Python"
+sen7 = sen6.split(",")
+print(sen7)
+
+for ch in sen7:
+    print(ch)
+
+s = "***hello world***"
+print(s.strip("*"))
+
+
+user = input("Enter a digit : ")
+if user.isdigit():
+    print(True)
+else:
+    print(False)
+
+word = "Pymaster India"
+print(word.swapcase())
+
+
+def ss(a, b):
+    result = a.find(b)
+    if result >= 0:
+        return True
+    else:
+        return False
+     
+
+a = ss("concat", "cat")
+print(a)
+
+
+s = "a::b::c"
+r = s.split("::")
+print("|".join(r))
+
+
+def counts(string):
+    count = 0
+    vowels = ["a", "e", "i", "o", "u"]
+    for ch in  string:
+        if ch.lower() in vowels:
+            count += 1
+        else:
+            pass
+
+    return count
+
+s = counts("aaa")
+print(s)
+
+
+sen8 = input("Enter a word : ")
+
+print(sen8.istitle())
+
+
+
+def sen(string):
+    return string.split()
+
+sss = sen(" i am ketan ")
+print(sss)
