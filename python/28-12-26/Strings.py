@@ -265,23 +265,79 @@
 
 
 
-n = int(input("Enter the Number between (1 to 100): "))
+# n = int(input("Enter the Number between (1 to 100): "))
 
-while n > 0:
-    if n == 1:
-        print("Not a Prime Number...")
-        break
- 
-    else:
-        if n == 2 or n == 3:
-            print("Prime Number")
-            break
-        count = 0
-        for i in range (1, 101):
-            if n % i == 0:
-                count += 1
-            if count > 2:
-                print("Not a Prime Number")
-            else:
-                print("Prime Number")
-                break
+# if n <= 1:
+#     print("Not a Prime Number..")
+
+# elif n <= 3:
+#     print("Prime Number...")
+
+# else:
+#     is_prime = True
+#     for i in range(2, n):
+#         if n % i == 0:
+#             is_prime = False
+#             break
+#     print("Prime Number" if is_prime else "Not a Prime Num.")
+
+
+# Fizz Buzzz
+
+# for i in range(1, 101):
+#     if i % 3 == 0 and i % 5 == 0:
+#         print("FizzBuzz")
+
+#     elif i % 3 == 0:
+#         print("Fizz")
+
+#     elif i % 5 == 0:
+#         print("Buzz")
+
+#     else:
+#         print(i)
+
+
+
+# numbers = [12, 45, 7, 23, 56, 89, 34, 18, 2, 67]
+
+# result = 0
+# for i in numbers:
+#     result += i
+# print("Sum is : ", result)
+# print("Average is : ", result / len(numbers))
+
+
+# big_num = 0
+# for i in numbers:
+#     if i > big_num:
+#         big_num = i
+# print(big_num)
+
+
+
+# num = int(input("Enter the number : "))
+
+# if num <= 1 :
+#     print("Not a Prime Number")
+
+# elif num <= 3:
+#     print("Prime Number")
+
+# else:
+#     is_prime = True
+#     for i in range(2, num):
+#         if num % i == 0:
+#             is_prime = False
+#             break
+
+#     print("Prime Number" if is_prime else "Not a Prime Number")
+
+
+numbers = [1, 2, 3, 4, 4, 5,2, 1, 6]
+
+
+count_dup = 0
+for i in numbers:
+    if 
+
